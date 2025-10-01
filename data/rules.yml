@@ -1,0 +1,38 @@
+version: "3.1"
+
+rules:
+
+- rule: Greet the user
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: Thank you response
+  steps:
+    - intent: thank_you
+    - action: utter_you_are_not_alone
+
+- rule: Explain shelter process
+  steps:
+    - intent: ask_shelter_process
+    - action: utter_shelter_process
+
+- rule: Emergency instructions
+  steps:
+    - intent: danger_now
+    - action: utter_emergency_instructions
+
+- rule: Comfort when scared
+  steps:
+    - intent: feel_scared
+    - action: utter_comfort
+
+- rule: Legal laws info
+  steps:
+    - intent: ask_for_laws
+    - action: utter_laws_against_abuse
+
+- rule: Emotional support response
+  steps:
+    - intent: emotional_support
+    - action: utter_emotional_support

@@ -1,0 +1,93 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - good day
+    - hey there
+    - greetings
+    - hey
+
+- intent: ask_for_help
+  examples: |
+    - I need help
+    - Can you help me?
+    - I’m looking for support
+    - please assist me
+    - I need assistance
+    - I'm struggling
+
+- intent: legal_support
+  examples: |
+    - I need legal help
+    - I want to report abuse legally
+    - I need advice on the law
+    - What does the law say about this?
+    - Help me take legal action
+    - I need legal support
+
+- intent: report_abuse
+  examples: |
+    - I'm being abused
+    - My partner hit me
+    - I need to report domestic violence
+    - Someone is hurting me
+    - I want to report gender-based violence
+    - I'm in a dangerous relationship
+
+- intent: find_shelter
+  examples: |
+    - I need a place to stay
+    - Is there a shelter nearby?
+    - Where can I go to be safe?
+    - Can you find me a women's shelter?
+    - I need a safe space
+
+- intent: ask_shelter_process
+  examples: |
+    - How do I get into a shelter?
+    - What do I need to get help from a shelter?
+    - How does the shelter process work?
+    - What are the steps to enter a shelter?
+
+- intent: ask_for_laws
+  examples: |
+    - What are my rights?
+    - What laws protect me?
+    - Is gender-based violence a crime?
+    - Does the law support me?
+
+- intent: feel_scared
+  examples: |
+    - I'm scared
+    - I don't feel safe
+    - I'm afraid something bad will happen
+    - I feel unsafe in my home
+    - I'm terrified
+
+- intent: emotional_support
+  examples: |
+    - I just want someone to talk to
+    - I feel overwhelmed
+    - Can you comfort me?
+    - I feel broken
+    - I need emotional support
+    - I feel alone
+
+- intent: danger_now
+  examples: |
+    - I'm in danger
+    - This is an emergency
+    - I need urgent help
+    - I’m being attacked right now
+    - Help me immediately
+
+- intent: thank_you
+  examples: |
+    - thank you
+    - I appreciate it
+    - thanks for the support
+    - you helped me
+    - thank you so much

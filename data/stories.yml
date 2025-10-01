@@ -1,0 +1,50 @@
+version: "3.1"
+
+stories:
+
+- story: Greet and seek help
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_for_help
+    - action: utter_ask_help_type
+
+- story: Abuse and legal help
+  steps:
+    - intent: report_abuse
+    - action: utter_report_abuse
+    - intent: legal_support
+    - action: utter_legal_support
+    - intent: ask_for_laws
+    - action: utter_laws_against_abuse
+    - intent: thank_you
+    - action: utter_you_are_not_alone
+
+- story: Abuse and find shelter
+  steps:
+    - intent: report_abuse
+    - action: utter_report_abuse
+    - intent: find_shelter
+    - action: utter_find_shelter
+    - intent: ask_shelter_process
+    - action: utter_shelter_process
+    - intent: thank_you
+    - action: utter_you_are_not_alone
+
+- story: Emotional support pathway
+  steps:
+    - intent: feel_scared
+    - action: utter_comfort
+    - intent: ask_for_help
+    - action: utter_ask_help_type
+    - intent: emotional_support
+    - action: utter_emotional_support
+    - intent: thank_you
+    - action: utter_you_are_not_alone
+
+- story: Emergency situation
+  steps:
+    - intent: danger_now
+    - action: utter_emergency_instructions
+    - intent: thank_you
+    - action: utter_you_are_not_alone

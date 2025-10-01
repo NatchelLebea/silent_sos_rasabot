@@ -1,0 +1,68 @@
+version: "3.1"
+
+intents:
+  - greet
+  - ask_for_help
+  - legal_support
+  - report_abuse
+  - find_shelter
+  - ask_shelter_process
+  - ask_for_laws
+  - feel_scared
+  - emotional_support
+  - danger_now
+  - thank_you
+
+responses:
+  utter_greet:
+    - text: "Hello. I'm here to support you. How can I help?"
+
+  utter_ask_help_type:
+    - text: "I'm here for you. Do you need legal advice, emotional support, or shelter?"
+
+  utter_legal_support:
+    - text: "You can file a report with the police. Free legal organizations are available — I can guide you."
+
+  utter_report_abuse:
+    - text: "I'm sorry you're going through this. You are not alone. Would you like legal advice, shelter, or emotional support?"
+
+  utter_find_shelter:
+    - text: |
+        I can help find a nearby shelter or safe house.
+        Please share your city or neighborhood to locate one closest to you.
+
+  utter_shelter_process:
+    - text: |
+        Most shelters are accessed through emergency hotlines, referrals, or local organizations.
+        I can provide numbers, websites, or steps to reach out.
+
+  utter_laws_against_abuse:
+    - text: |
+        Yes, gender-based violence is a crime.
+        You have the right to legal protection, restraining orders, and justice.
+        I can help you understand your rights and how to act on them.
+
+  utter_comfort:
+    - text: |
+        You're not alone. Your safety and emotions matter.
+        I'm here with you, and there are people who truly care.
+
+  utter_emotional_support:
+    - text: |
+        Talking helps. You're not weak for feeling overwhelmed.
+        Let's work through this together. I'm here to listen.
+
+  utter_emergency_instructions:
+    - text: |
+        Please call emergency services immediately.
+        If possible, find a safe place or alert someone nearby.
+        I’m here with you while you decide what to do next.
+
+  utter_you_are_not_alone:
+    - text: |
+        You're incredibly brave. Support is available and you're not alone in this journey.
+        Reach out anytime.
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
